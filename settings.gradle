@@ -1,0 +1,9 @@
+rootProject.name = 'ECO'
+
+include 'eureka-server'
+include 'gateway-service'
+include 'seller-service'
+include 'market-service'
+include 'chat-service'
+include 'buyer-service'
+include 'admin-service'
